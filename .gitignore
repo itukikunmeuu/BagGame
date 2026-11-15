@@ -1,0 +1,5 @@
+# Unity project rules live in BagGame/.gitignore
+.vs/
+Thumbs.db
+Desktop.ini
+.DS_Store
